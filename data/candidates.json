@@ -1,20 +1,6 @@
 {
-  "checked_at": "2026-12-04T20:42:36.486437+00:00",
+  "checked_at": "2026-12-04T20:50:37.574034+00:00",
   "items": [
-    {
-      "title": "GTA 6 - EL ROBO MAS EPICO! #17",
-      "summary": "Juegos -70% DTO: https://ene.ba/Vegetta Colección Exclusiva de Vegetta777: https://ene.ba/Vegetta-Top-List ⭐️ MI ...",
-      "url": "https://www.youtube.com/watch?v=lChFrwuMbPE",
-      "published": "2026-12-04T18:00:32Z",
-      "source": "VEGETTA777",
-      "source_type": "youtube",
-      "youtube_video_id": "lChFrwuMbPE",
-      "views": 117383,
-      "trend_score": 65,
-      "is_trending": true,
-      "priority": "trend",
-      "topic_id": "ed3d82cbba321922e09226eee53134f252dcde8f"
-    },
     {
       "title": "GTA 6 - Entrei no FINAL DO JOGO completo!",
       "summary": "Pichau: https://pruuu.me/lipaoblack Vídeos todos os dias as 11hrs e as 14.30hrs.",
@@ -744,20 +730,6 @@
       "topic_id": "7aac70f59183d0fa44397d4634d5e0399f929bc2"
     },
     {
-      "title": "Slapping Npc is so satisfying in gta 6😭😂 #gta6 #gta #ps5gaming #gtav #vicecity #gaming",
-      "summary": "GTA 6, GTA VI, Grand Theft Auto 6, Grand Theft Auto VI, GTA 6 live, GTA VI live stream, GTA 6 gameplay, GTA 6 PS5, GTA 6 Hindi ...",
-      "url": "https://www.youtube.com/watch?v=mGL_0Udf2OI",
-      "published": "2026-12-04T14:48:31Z",
-      "source": "Jaizee",
-      "source_type": "youtube",
-      "youtube_video_id": "mGL_0Udf2OI",
-      "views": 911,
-      "trend_score": 50,
-      "is_trending": false,
-      "priority": "regular",
-      "topic_id": "9c31928f06102bf07d61dc32cfb9d59c66e7eeca"
-    },
-    {
       "title": "What If You Touch an ELECTRIC TRANSFORMER in GTA 6?",
       "summary": "What happens if you touch an electric transformer in every GTA game? ⚡ From GTA 3 to GTA 5, I tested what happens when our ...",
       "url": "https://www.youtube.com/watch?v=_A5lanQ1POY",
@@ -1400,6 +1372,32 @@
       "is_trending": false,
       "priority": "regular",
       "topic_id": "071737b66b16daf03abe95da4adc8d0609faece8"
+    },
+    {
+      "title": "Slapping Npc is so satisfying in gta 6😭😂 #gta6 #gta #ps5gaming #gtav #vicecity #gaming",
+      "summary": "GTA 6, GTA VI, Grand Theft Auto 6, Grand Theft Auto VI, GTA 6 live, GTA VI live stream, GTA 6 gameplay, GTA 6 PS5, GTA 6 Hindi ...",
+      "url": "https://www.youtube.com/watch?v=mGL_0Udf2OI",
+      "published": "2026-12-04T14:48:31Z",
+      "source": "Jaizee",
+      "source_type": "youtube",
+      "youtube_video_id": "mGL_0Udf2OI",
+      "views": 911,
+      "trend_score": 40,
+      "is_trending": false,
+      "priority": "regular",
+      "topic_id": "9c31928f06102bf07d61dc32cfb9d59c66e7eeca"
+    },
+    {
+      "title": "GTA 6 PC Release Date: Everything We Know So Far",
+      "summary": "GTA 6 is out on PS5 and Xbox, but PC players are still waiting: What Rockstar has said, what history suggests and when a PC version could arrive.",
+      "url": "https://www.ign.com/articles/gta-6-pc-release-date",
+      "published": "Fri, 4 Dec 2026 17:09:27 +0000",
+      "source": "https://feeds.feedburner.com/ign/games-all",
+      "source_type": "rss",
+      "trend_score": 10,
+      "is_trending": false,
+      "priority": "regular",
+      "topic_id": "7c3a2df4c863824b8400c06227ac9d1127add26c"
     }
   ]
 }
