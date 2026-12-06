@@ -1,20 +1,6 @@
 {
-  "checked_at": "2026-12-06T14:39:36.383894+00:00",
+  "checked_at": "2026-12-06T14:44:16.577462+00:00",
   "items": [
-    {
-      "title": "ASHOK IN GTA 6 SECRETS + FREE ROAM தமிழ் 🍿❗❗",
-      "summary": "For sponsorships and paid promotions, collaborationswithjk@gmail.com IG: https://www.instagram.com/jk16377/ Subreddit: ...",
-      "url": "https://www.youtube.com/watch?v=3jRsMUFyaSk",
-      "published": "2026-12-06T13:32:30Z",
-      "source": "JK",
-      "source_type": "youtube",
-      "youtube_video_id": "3jRsMUFyaSk",
-      "views": 13332,
-      "trend_score": 60,
-      "is_trending": false,
-      "priority": "regular",
-      "topic_id": "e1c1ab7797c3593b8450601194cd03f60a8d38cd"
-    },
     {
       "title": "Train vs Car Physics in EVERY GTA! (GTA 6)🚂💥@TheViceRushGaming #gta #shorts",
       "summary": "Testing Train vs Car crash physics and collision logic across Grand Theft Auto games! Watch how train impacts evolved from GTA ...",
@@ -1400,6 +1386,18 @@
       "is_trending": false,
       "priority": "regular",
       "topic_id": "2ceb688bfd862987740c0c0d4abed45198a55315"
+    },
+    {
+      "title": "Another 99 Incredible Details in GTA 6",
+      "summary": "The moment we finalised our first dive into GTA 6’s astonishing attention to detail, GTA 6 immediately provided another avalanche of examples!",
+      "url": "https://www.ign.com/articles/another-99-incredible-details-in-gta-6",
+      "published": "Sat, 5 Dec 2026 15:00:00 +0000",
+      "source": "https://feeds.feedburner.com/ign/games-all",
+      "source_type": "rss",
+      "trend_score": 10,
+      "is_trending": false,
+      "priority": "regular",
+      "topic_id": "45114c38d857bcefe9f1a1b11f52954f7b186d3d"
     }
   ]
 }
