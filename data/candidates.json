@@ -1,20 +1,6 @@
 {
-  "checked_at": "2026-12-08T20:43:48.680682+00:00",
+  "checked_at": "2026-12-08T20:54:08.651377+00:00",
   "items": [
-    {
-      "title": "Tu Madre No te deja Jugar GTA 6😡⚠️#comedia",
-      "summary": "humor #gta #gta6.",
-      "url": "https://www.youtube.com/watch?v=HF2Sayvgkgs",
-      "published": "2026-12-08T16:09:46Z",
-      "source": "YERRIKILLERXD",
-      "source_type": "youtube",
-      "youtube_video_id": "HF2Sayvgkgs",
-      "views": 217125,
-      "trend_score": 65,
-      "is_trending": true,
-      "priority": "trend",
-      "topic_id": "28a34f0fc07fa6f0ad403472f1b6c426ee037809"
-    },
     {
       "title": "GTA 6 Main Slow (Part 6) - VICE CITY ADALAH KOTA PANTAI... SANTAI...‼️EAAA... 😍",
       "summary": "Yang mau dukung TARA ARTS gassss langsung ke: https://gg.ggwp.id/TaraArtsGame Mau main GTA VI di PS5? Gas beli voucher ...",
@@ -1400,6 +1386,18 @@
       "is_trending": false,
       "priority": "regular",
       "topic_id": "3da4f1ae9d05a3bd02d033eb5b74d2715d009266"
+    },
+    {
+      "title": "GTA 6 Has a Massive Conspiracy That Is Sending Fans All Over the Map Trying to Connect the Dots",
+      "summary": "There's a massive GTA 6 conspiracy that is sending fans all around Leonida in hopes of tying various clues together.",
+      "url": "https://www.ign.com/articles/gta-6-gliding-man-conspiracy-easter-egg-firewatch-towers",
+      "published": "Tue, 8 Dec 2026 19:42:48 +0000",
+      "source": "https://www.ign.com/rss/v2/articles/feed",
+      "source_type": "rss",
+      "trend_score": 10,
+      "is_trending": false,
+      "priority": "regular",
+      "topic_id": "58d5a19112b905ca49d06660931e5374994d9a99"
     }
   ]
 }
