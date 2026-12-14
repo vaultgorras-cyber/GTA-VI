@@ -1,20 +1,6 @@
 {
-  "checked_at": "2026-12-14T21:05:50.885602+00:00",
+  "checked_at": "2026-12-14T21:13:58.369030+00:00",
   "items": [
-    {
-      "title": "A Rockstar realmente pensou em tudo no GTA 6...🤯🔥 #gta #gta5 #gta6",
-      "summary": "Créditos: gta2025.",
-      "url": "https://www.youtube.com/watch?v=ahxnY6lhoyY",
-      "published": "2026-12-14T15:15:32Z",
-      "source": "Ricardo Games",
-      "source_type": "youtube",
-      "youtube_video_id": "ahxnY6lhoyY",
-      "views": 257738,
-      "trend_score": 65,
-      "is_trending": true,
-      "priority": "trend",
-      "topic_id": "76006133f1f56a624cad17a74537e09b4649b5c7"
-    },
     {
       "title": "La Piscina MALDITA en GTA 6",
       "summary": "gta #gta5 #GTAV #gtaonline #gta5online #gta6 #GTAVI Datos desconocidos sobre GTA 5 y GTA 6 que te sorprenderán Descubre ...",
@@ -70,20 +56,6 @@
       "is_trending": false,
       "priority": "regular",
       "topic_id": "728049d3a14181b32a7e6d1a1c3924178d68c59f"
-    },
-    {
-      "title": "GTA 6 AUF 100% | Nebenmissionen &amp; Map erkunden",
-      "summary": "Livestream Spenden: https://www.tipeeestream.com/csyon/donation Holy auschecken und mit dem Code CSYON ganze 10% ...",
-      "url": "https://www.youtube.com/watch?v=NxFuJmGE4pk",
-      "published": "2026-12-14T15:12:43Z",
-      "source": "CSYON",
-      "source_type": "youtube",
-      "youtube_video_id": "NxFuJmGE4pk",
-      "views": 23565,
-      "trend_score": 60,
-      "is_trending": false,
-      "priority": "regular",
-      "topic_id": "d813306ef28c43a8599e67ddf5f1ce357e0820a1"
     },
     {
       "title": "GTA 6 - EXPLORANDO e JOGANDO GTA 6 AO VIVO no PS5 PRO! (MELHOR JOGO DO MUNDO)",
@@ -436,18 +408,18 @@
       "topic_id": "edde6444baa0780619e79c1e8491cc9b95a371e1"
     },
     {
-      "title": "😂 COMO FAZER SIX SEVEN 67 NO GTA 6! 🕺",
-      "summary": "COMO FAZER SIX SEVEN 67 NO GTA 6! ⭐ DISCORD DO CANAL: https://discord.gg/4zgCqWes8 Aprenda como fazer o SIX ...",
-      "url": "https://www.youtube.com/watch?v=DKlKNp2ESwc",
-      "published": "2026-12-14T15:11:49Z",
-      "source": "BinoX",
+      "title": "GTA 6 AUF 100% | Nebenmissionen &amp; Map erkunden",
+      "summary": "Livestream Spenden: https://www.tipeeestream.com/csyon/donation Holy auschecken und mit dem Code CSYON ganze 10% ...",
+      "url": "https://www.youtube.com/watch?v=NxFuJmGE4pk",
+      "published": "2026-12-14T15:12:43Z",
+      "source": "CSYON",
       "source_type": "youtube",
-      "youtube_video_id": "DKlKNp2ESwc",
-      "views": 208,
+      "youtube_video_id": "NxFuJmGE4pk",
+      "views": 23565,
       "trend_score": 50,
       "is_trending": false,
       "priority": "regular",
-      "topic_id": "6cf36c182b0fc630af68f73dab40771bea05da5d"
+      "topic_id": "d813306ef28c43a8599e67ddf5f1ce357e0820a1"
     },
     {
       "title": "GTA 6 Walkthrough Gameplay Part 26 - HEAVY LIFTING (GRAND THEFT AUTO 6)",
@@ -1150,6 +1122,20 @@
       "topic_id": "8601a49ce393a33dc06f404ca1acb13412a00e20"
     },
     {
+      "title": "😂 COMO FAZER SIX SEVEN 67 NO GTA 6! 🕺",
+      "summary": "COMO FAZER SIX SEVEN 67 NO GTA 6! ⭐ DISCORD DO CANAL: https://discord.gg/4zgCqWes8 Aprenda como fazer o SIX ...",
+      "url": "https://www.youtube.com/watch?v=DKlKNp2ESwc",
+      "published": "2026-12-14T15:11:49Z",
+      "source": "BinoX",
+      "source_type": "youtube",
+      "youtube_video_id": "DKlKNp2ESwc",
+      "views": 208,
+      "trend_score": 40,
+      "is_trending": false,
+      "priority": "regular",
+      "topic_id": "6cf36c182b0fc630af68f73dab40771bea05da5d"
+    },
+    {
       "title": "NUNCA roube esse carro no GTA 6 🚨 #gta6 #shorts",
       "summary": "O antifurto te tranca lá dentro e leva você direto pra polícia. Você roubaria mesmo assim? Mais 20 respostas sobre o GTA 6: ...",
       "url": "https://www.youtube.com/watch?v=UXT9vBaD1NM",
@@ -1400,6 +1386,18 @@
       "is_trending": false,
       "priority": "regular",
       "topic_id": "38b6d7f43c5eecb36372993c9c0b95cc0a187db5"
+    },
+    {
+      "title": "Today’s Best Deals: $10 Off GTA 6 for PS5, Samsung Switch 2 Memory Card, and Silent Hill: Townfall",
+      "summary": "Don’t miss discounts on LEGO, Switch 2 games, and more awesome gifts.",
+      "url": "https://www.ign.com/articles/best-deals-for-december-14-2026",
+      "published": "Mon, 14 Dec 2026 17:00:00 +0000",
+      "source": "https://www.ign.com/rss/v2/articles/feed",
+      "source_type": "rss",
+      "trend_score": 10,
+      "is_trending": false,
+      "priority": "regular",
+      "topic_id": "3755fc08263f155667e8e91bb68d1351bd846c20"
     }
   ]
 }
